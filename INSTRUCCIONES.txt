@@ -1,0 +1,5 @@
+CONVERSIÓN DE COORDENADAS
+
+Extrae el ZIP. Sube su contenido a la raíz del repositorio público de GitHub. Activa Settings > Pages > Deploy from a branch > main > /(root). Abre la URL HTTPS y añade la aplicación en Safari (iPhone) o Edge/Chrome (Windows). Tras la primera carga completa, comprueba el funcionamiento sin conexión.
+
+Calibración del Excel: origen QGIS (39.552376, +4.438694), origen real (43.362742, -3.072475); escala de latitud 1.298 y longitud 1.298*1.3722/1.294. La inversión corrige la fórmula K25 y la singularidad del rumbo oeste exacto. Los componentes DMS se suman con su signo, tal como en el Excel.
